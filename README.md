@@ -43,5 +43,9 @@ python main.py
 ## Project Purpose
 This project explores human-computer interaction through computer vision, providing a touch-free way to control basic computer operations.
 
+## Project Preview
+
+![Gesture Control System](gesture-control-demo.png)
+
 ## Author
 Aleesha Sajid
